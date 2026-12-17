@@ -77,10 +77,6 @@ I don't work with systems in isolation. A change in a portal can reach **SAP HCM
 
 ## `04 / CERTIFICATIONS & CREDENTIALS`
 
-<details>
-<summary><b>EXPAND / 11 VERIFIED CREDENTIALS</b></summary>
-<br />
-
 | Area | Certification / Program | Issuer | Record |
 |:--|:--|:--|:--:|
 | AI Security | Certified AI Agent Security Specialist 2026 | Proofpoint | [Verify ↗](https://www.credly.com/badges/3e864356-3586-4cea-a5fd-83291c69a9a1) |
@@ -96,8 +92,6 @@ I don't work with systems in isolation. A change in a portal can reach **SAP HCM
 | Ethics | Computing, Ethics, and Society Specialization | University of Colorado Boulder | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/2DJ807QGY64L) |
 
 <sub>The SSCP entry represents exam preparation, not the ISC2 SSCP certification.</sub>
-
-</details>
 
 <br />
 
