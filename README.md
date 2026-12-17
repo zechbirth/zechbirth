@@ -77,44 +77,15 @@ I don't work with systems in isolation. A change in a portal can reach **SAP HCM
 
 ## `04 / CERTIFICATIONS & CREDENTIALS`
 
-### Professional & Technical Certifications
-
-<table>
-<tr>
-<td width="33%" valign="top">
-  <sub><b>01 / ARTIFICIAL INTELLIGENCE SECURITY</b></sub>
-  <h3>Certified AI Agent Security Specialist 2026</h3>
-  <b>Proofpoint</b>
-  <br /><br />
-  <a href="https://www.credly.com/badges/3e864356-3586-4cea-a5fd-83291c69a9a1">VERIFY CREDENTIAL ↗</a>
-</td>
-<td width="34%" valign="top">
-  <sub><b>02 / OFFENSIVE SECURITY</b></sub>
-  <h3>API Penetration Testing</h3>
-  <b>APIsec University</b>
-  <br /><br />
-  <a href="https://www.credly.com/badges/04a1f7b5-ac9d-4096-ad22-4df67dd0333e/public_url">VERIFY CREDENTIAL ↗</a>
-</td>
-<td width="33%" valign="top">
-  <sub><b>03 / APPLIED CRYPTOGRAPHY</b></sub>
-  <h3>Post-Quantum Cryptography</h3>
-  <b>Science of Apps</b>
-  <br />
-  <code>WITH DISTINCTION</code>
-  <br /><br />
-  <a href="https://scienceofapps.com/certification/verify/?id=SOA-PQC-8AU5-TWHU">VERIFY CREDENTIAL ↗</a>
-</td>
-</tr>
-</table>
-
-### Academic & Professional Development
-
 <details>
-<summary><b>EXPAND / 08 VERIFIED COURSE & PROGRAM RECORDS</b></summary>
+<summary><b>EXPAND / 11 VERIFIED CREDENTIALS</b></summary>
 <br />
 
-| Area | Course / Program | Issuer | Record |
+| Area | Certification / Program | Issuer | Record |
 |:--|:--|:--|:--:|
+| AI Security | Certified AI Agent Security Specialist 2026 | Proofpoint | [Verify ↗](https://www.credly.com/badges/3e864356-3586-4cea-a5fd-83291c69a9a1) |
+| Offensive Security | API Penetration Testing | APIsec University | [Verify ↗](https://www.credly.com/badges/04a1f7b5-ac9d-4096-ad22-4df67dd0333e/public_url) |
+| Cryptography | Post-Quantum Cryptography **(with Distinction)** | Science of Apps | [Verify ↗](https://scienceofapps.com/certification/verify/?id=SOA-PQC-8AU5-TWHU) |
 | Enterprise | SAP Technology Consultant Professional Certificate | SAP | [Verify ↗](https://www.coursera.org/account/accomplishments/professional-cert/YUOP4VIHY6BJ) |
 | Architecture | Software Design and Architecture | University of Alberta | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/HJ5SN309LCAO) |
 | Security | Security and Ethical Hacking Specialization | University of Colorado Boulder | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/MBWC3BLK5HWE) |
@@ -124,7 +95,7 @@ I don't work with systems in isolation. A change in a portal can reach **SAP HCM
 | AI Product | AI Product Management Specialization | Duke University | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/NJ75BQTI6MZX) |
 | Ethics | Computing, Ethics, and Society Specialization | University of Colorado Boulder | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/2DJ807QGY64L) |
 
-<sub>Course and program completions are distinct from professional certifications. The SSCP entry represents exam preparation, not the ISC2 SSCP certification.</sub>
+<sub>The SSCP entry represents exam preparation, not the ISC2 SSCP certification.</sub>
 
 </details>
 
