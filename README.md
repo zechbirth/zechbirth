@@ -2,7 +2,7 @@
   <img src="./assets/control-plane.svg" alt="ZECH — Engineering across boundaries. Enterprise systems, integrations and security." width="100%" />
   <br /><br />
   <a href="https://www.linkedin.com/in/zechbirth"><img src="./assets/link-linkedin.svg" alt="Connect on LinkedIn" height="42" /></a>&nbsp;
-  <a href="https://github.com/zechbirth"><img src="./assets/link-github.svg" alt="View GitHub profile" height="42" /></a>
+  <a href="https://github.com/zechbirth"><img src="./assets/link-orcid.svg" alt="View ORCID profile" height="42" /></a>
 </div>
 
 <br />
