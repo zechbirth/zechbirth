@@ -2,7 +2,7 @@
   <img src="./assets/control-plane.svg" alt="ZECH — Engineering across boundaries. Enterprise systems, integrations and security." width="100%" />
   <br /><br />
   <a href="https://www.linkedin.com/in/zechbirth"><img src="./assets/link-linkedin.svg" alt="Connect on LinkedIn" height="42" /></a>&nbsp;
-  <a href="https://orcid.org/0009-0008-0388-0257"><img src="./assets/link-orcid.svg" alt="View ORCID profile" height="42" /></a>
+  <a href="https://github.com/zechbirth"><img src="./assets/link-github.svg" alt="View GitHub profile" height="42" /></a>
 </div>
 
 <br />
@@ -57,32 +57,74 @@ I don't work with systems in isolation. A change in a portal can reach **SAP HCM
 
 <table>
 <tr>
-<td width="33%" valign="top"><strong>SECURE ARCHITECTURE</strong><br /><br />Identity boundaries, API security, threat-informed design, and practical controls for enterprise applications.</td>
-<td width="34%" valign="top"><strong>POST-QUANTUM SECURITY</strong><br /><br />Cryptographic migration, crypto-agility, and what quantum-safe transitions mean for existing systems.</td>
-<td width="33%" valign="top"><strong>APPLIED AI</strong><br /><br />AI agents, product decisions, and where automation can be useful without weakening oversight or security.</td>
+<td width="33%" valign="top">
+  <strong>SECURE ARCHITECTURE</strong>
+  <br /><br />
+  Identity boundaries, API security, threat-informed design, and practical controls for enterprise applications.
+</td>
+<td width="34%" valign="top">
+  <strong>POST-QUANTUM SECURITY</strong>
+  <br /><br />
+  Cryptographic migration, crypto-agility, and what quantum-safe transitions mean for existing systems.
+</td>
+<td width="33%" valign="top">
+  <strong>APPLIED AI</strong>
+  <br /><br />
+  AI agents, product decisions, and where automation can be useful without weakening oversight or security.
+</td>
 </tr>
 </table>
 
-## `04 / LEARNING ARCHIVE`
+## `04 / CERTIFICATIONS & CREDENTIALS`
 
-A selection of **eight completed courses and programs**, with public verification links.
+### Professional & Technical Certifications
+
+<table>
+<tr>
+<td width="33%" valign="top">
+  <sub><b>01 / ARTIFICIAL INTELLIGENCE SECURITY</b></sub>
+  <h3>Certified AI Agent Security Specialist 2026</h3>
+  <b>Proofpoint</b>
+  <br /><br />
+  <a href="https://www.credly.com/badges/3e864356-3586-4cea-a5fd-83291c69a9a1">VERIFY CREDENTIAL ↗</a>
+</td>
+<td width="34%" valign="top">
+  <sub><b>02 / OFFENSIVE SECURITY</b></sub>
+  <h3>API Penetration Testing</h3>
+  <b>APIsec University</b>
+  <br /><br />
+  <a href="https://www.credly.com/badges/04a1f7b5-ac9d-4096-ad22-4df67dd0333e/public_url">VERIFY CREDENTIAL ↗</a>
+</td>
+<td width="33%" valign="top">
+  <sub><b>03 / APPLIED CRYPTOGRAPHY</b></sub>
+  <h3>Post-Quantum Cryptography</h3>
+  <b>Science of Apps</b>
+  <br />
+  <code>WITH DISTINCTION</code>
+  <br /><br />
+  <a href="https://scienceofapps.com/certification/verify/?id=SOA-PQC-8AU5-TWHU">VERIFY CREDENTIAL ↗</a>
+</td>
+</tr>
+</table>
+
+### Academic & Professional Development
 
 <details>
-<summary><b>EXPAND / 08 VERIFIED COURSE RECORDS</b></summary>
+<summary><b>EXPAND / 08 VERIFIED COURSE & PROGRAM RECORDS</b></summary>
 <br />
 
 | Area | Course / Program | Issuer | Record |
 |:--|:--|:--|:--:|
-| Enterprise | SAP Technology Consultant Professional Certificate | SAP | [Open](https://www.coursera.org/account/accomplishments/professional-cert/YUOP4VIHY6BJ) |
-| Architecture | Software Design and Architecture | University of Alberta | [Open](https://www.coursera.org/account/accomplishments/specialization/HJ5SN309LCAO) |
-| Security | Security and Ethical Hacking Specialization | University of Colorado Boulder | [Open](https://www.coursera.org/account/accomplishments/specialization/MBWC3BLK5HWE) |
-| Security | Cyber Security — Technology and Governance Specialization | University of London | [Open](https://www.coursera.org/account/accomplishments/specialization/S5C3LO2DLGSK) |
-| Security | SSCP Exam Preparation Specialization | Packt | [Open](https://www.coursera.org/account/accomplishments/specialization/6K0PI6RM0JHG) |
-| Machine Learning | Machine Learning Specialization | Stanford Online / DeepLearning.AI | [Open](https://www.coursera.org/account/accomplishments/specialization/XZ95HNBJ8GCD) |
-| AI Product | AI Product Management Specialization | Duke University | [Open](https://www.coursera.org/account/accomplishments/specialization/NJ75BQTI6MZX) |
-| Ethics | Computing, Ethics, and Society Specialization | University of Colorado Boulder | [Open](https://www.coursera.org/account/accomplishments/specialization/2DJ807QGY64L) |
+| Enterprise | SAP Technology Consultant Professional Certificate | SAP | [Verify ↗](https://www.coursera.org/account/accomplishments/professional-cert/YUOP4VIHY6BJ) |
+| Architecture | Software Design and Architecture | University of Alberta | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/HJ5SN309LCAO) |
+| Security | Security and Ethical Hacking Specialization | University of Colorado Boulder | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/MBWC3BLK5HWE) |
+| Security | Cyber Security — Technology and Governance Specialization | University of London | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/S5C3LO2DLGSK) |
+| Security | SSCP Exam Preparation Specialization | Packt | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/6K0PI6RM0JHG) |
+| Machine Learning | Machine Learning Specialization | Stanford Online / DeepLearning.AI | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/XZ95HNBJ8GCD) |
+| AI Product | AI Product Management Specialization | Duke University | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/NJ75BQTI6MZX) |
+| Ethics | Computing, Ethics, and Society Specialization | University of Colorado Boulder | [Verify ↗](https://www.coursera.org/account/accomplishments/specialization/2DJ807QGY64L) |
 
-<sub>Course and program completions are distinct from professional certifications. The SSCP entry is preparation for the exam, not the ISC2 SSCP certification.</sub>
+<sub>Course and program completions are distinct from professional certifications. The SSCP entry represents exam preparation, not the ISC2 SSCP certification.</sub>
 
 </details>
 
@@ -91,5 +133,9 @@ A selection of **eight completed courses and programs**, with public verificatio
 <div align="center">
   <img src="./assets/signature.svg" alt="Make the complex operable. Design, trace, secure, improve." width="100%" />
   <br />
-  <sub><a href="https://github.com/zechbirth">GITHUB / @ZECHBIRTH</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/zechbirth">CONNECT / LINKEDIN</a></sub>
+  <sub>
+    <a href="https://github.com/zechbirth">GITHUB / @ZECHBIRTH</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/zechbirth">CONNECT / LINKEDIN</a>
+  </sub>
 </div>
