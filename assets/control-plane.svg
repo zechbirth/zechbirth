@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480" role="img" aria-labelledby="title desc">
+<title id="title">ZECH — engineering across boundaries</title>
+<desc id="desc">A cyber-industrial identity graphic with ZECH typography, a precision network of systems, and enterprise architecture metadata.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1720"/><stop offset=".54" stop-color="#070C13"/><stop offset="1" stop-color="#111125"/></linearGradient>
+ <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B5FFCF"/><stop offset=".58" stop-color="#64DCE8"/><stop offset="1" stop-color="#9189FC"/></linearGradient>
+ <radialGradient id="bloom"><stop stop-color="#6AE9BA" stop-opacity=".19"/><stop offset="1" stop-color="#6AE9BA" stop-opacity="0"/></radialGradient>
+ <radialGradient id="bloom2"><stop stop-color="#9189FC" stop-opacity=".14"/><stop offset="1" stop-color="#9189FC" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+ <clipPath id="frame"><rect width="1400" height="480" rx="21"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1400" height="480" fill="url(#background)"/>
+<circle cx="1120" cy="182" r="380" fill="url(#bloom)"/>
+<circle cx="1220" cy="338" r="340" fill="url(#bloom2)"/>
+
+<path d="M735 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M771 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M807 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M843 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M879 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M915 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M951 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M987 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1023 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1059 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1095 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1131 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1167 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1203 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1239 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1275 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1311 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1347 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1383 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M1419 0 V480" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 20 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 56 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 92 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 128 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 164 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 200 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 236 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 272 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 308 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 344 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 380 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 416 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<path d="M725 452 H1400" stroke="#172630" stroke-width=".8" opacity=".67"/>
+<rect x="24" y="24" width="1352" height="432" rx="9" fill="none" stroke="#354750" stroke-opacity=".8"/>
+<path d="M24 70 H1376" stroke="#253641" stroke-width="1"/>
+<path d="M24 404 H1376" stroke="#253641" stroke-width="1"/>
+<path d="M24 404 H516" stroke="url(#rail)" stroke-width="3"/>
+<path d="M24 24 H92 M24 24 V88 M1308 24 H1376 V92 M24 390 V456 H90 M1308 456 H1376 V388" fill="none" stroke="#B5FFCF" stroke-width="1.8" opacity=".72"/>
+<rect x="52" y="42" width="10" height="10" rx="2" fill="#B5FFCF"/>
+<text x="74" y="51" font-family="Consolas,monospace" font-weight="bold" font-size="14" letter-spacing="2" fill="#F6F9F7">ZECH://CONTROL-PLANE</text>
+<text x="1327" y="51" text-anchor="end" font-family="Consolas,monospace" font-size="13" letter-spacing="1.4" fill="#8C9DA9">PROFILE / SYSTEM 01</text>
+
+<text x="66" y="235" font-family="Arial,Helvetica,sans-serif" font-size="166" font-weight="900" letter-spacing="-9" fill="#F6F9F7">ZECH</text>
+<circle cx="535" cy="212" r="13" fill="#B5FFCF"/>
+<path d="M65 269 H615" stroke="#34444E" stroke-width="1"/>
+<text x="66" y="308" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="bold" letter-spacing="1" fill="#F6F9F7">ENGINEERING ACROSS BOUNDARIES</text>
+<text x="68" y="348" font-family="Consolas,monospace" font-size="16" fill="#8C9DA9">ENTERPRISE SYSTEMS  /  INTEGRATIONS  /  SECURITY</text>
+
+<circle cx="1090" cy="240" r="173" fill="none" stroke="#64DCE8" stroke-width="1" stroke-dasharray="2 9" opacity="0.2"/>
+<circle cx="1090" cy="240" r="135" fill="none" stroke="#64DCE8" stroke-width="1" stroke-dasharray="2 9" opacity="0.4"/>
+<circle cx="1090" cy="240" r="98" fill="none" stroke="#64DCE8" stroke-width="1" stroke-dasharray="2 9" opacity="0.6"/>
+<path d="M1090 240 L905 167" stroke="#7EDBC6" stroke-width="2" opacity=".4"/>
+<path d="M1090 240 L905 167" stroke="#B5FFCF" stroke-width="1" stroke-dasharray="6 10" opacity=".6"/>
+<path d="M1090 240 L1232 144" stroke="#7EDBC6" stroke-width="2" opacity=".4"/>
+<path d="M1090 240 L1232 144" stroke="#B5FFCF" stroke-width="1" stroke-dasharray="6 10" opacity=".6"/>
+<path d="M1090 240 L1293 308" stroke="#7EDBC6" stroke-width="2" opacity=".4"/>
+<path d="M1090 240 L1293 308" stroke="#B5FFCF" stroke-width="1" stroke-dasharray="6 10" opacity=".6"/>
+<path d="M1090 240 L1029 365" stroke="#7EDBC6" stroke-width="2" opacity=".4"/>
+<path d="M1090 240 L1029 365" stroke="#B5FFCF" stroke-width="1" stroke-dasharray="6 10" opacity=".6"/>
+<path d="M905 167 L905 106 L1015 106 M1232 144 L1312 144 L1312 107 M1293 308 L1320 308 L1320 350 M1029 365 L965 365 L965 390" fill="none" stroke="#4B7280" stroke-width="1.5" stroke-linecap="square"/>
+
+<polygon points="1146.3,272.5 1090.0,305.0 1033.7,272.5 1033.7,207.5 1090.0,175.0 1146.3,207.5" fill="#0B2228" stroke="#B5FFCF" stroke-width="1.9"/>
+<circle cx="1090" cy="240" r="45" fill="#0A1720" stroke="#4C7D78" stroke-width="1.1"/>
+<path d="M1076 233 h28 M1076 245 h28" stroke="#B5FFCF" stroke-width="2.4"/>
+<text x="1090" y="272" text-anchor="middle" fill="#8C9DA9" font-size="11" font-family="Consolas,monospace" letter-spacing="1.1">CORE</text>
+<circle cx="905" cy="167" r="9" fill="#B5FFCF" opacity=".15" filter="url(#glow)"/>
+<circle cx="905" cy="167" r="4" fill="#B5FFCF"/>
+<rect x="833" y="136" width="68" height="27" rx="5" fill="#0B1821" stroke="#355E60"/>
+<text x="841" y="153" fill="#F6F9F7" font-family="Consolas,monospace" font-size="13" letter-spacing="1">SAP</text>
+<circle cx="1232" cy="144" r="9" fill="#B5FFCF" opacity=".15" filter="url(#glow)"/>
+<circle cx="1232" cy="144" r="4" fill="#B5FFCF"/>
+<rect x="1237" y="105" width="91" height="27" rx="5" fill="#0B1821" stroke="#355E60"/>
+<text x="1245" y="122" fill="#F6F9F7" font-family="Consolas,monospace" font-size="13" letter-spacing="1">CLOUD</text>
+<circle cx="1293" cy="308" r="9" fill="#B5FFCF" opacity=".15" filter="url(#glow)"/>
+<circle cx="1293" cy="308" r="4" fill="#B5FFCF"/>
+<rect x="1196" y="332" width="115" height="27" rx="5" fill="#0B1821" stroke="#355E60"/>
+<text x="1204" y="349" fill="#F6F9F7" font-family="Consolas,monospace" font-size="13" letter-spacing="1">IDENTITY</text>
+<circle cx="1029" cy="365" r="9" fill="#B5FFCF" opacity=".15" filter="url(#glow)"/>
+<circle cx="1029" cy="365" r="4" fill="#B5FFCF"/>
+<rect x="994" y="375" width="70" height="27" rx="5" fill="#0B1821" stroke="#355E60"/>
+<text x="1002" y="392" fill="#F6F9F7" font-family="Consolas,monospace" font-size="13" letter-spacing="1">APIs</text>
+<text x="63" y="434" fill="#B5FFCF" font-family="Consolas,monospace" font-size="13" letter-spacing="2">● ONLINE</text>
+<text x="265" y="434" fill="#8C9DA9" font-family="Consolas,monospace" font-size="13" letter-spacing="1.1">SAP HCM    •    AZURE    •    REST APIs    •    ENTRA ID</text>
+<text x="1332" y="434" text-anchor="end" fill="#64DCE8" font-family="Consolas,monospace" font-size="13" letter-spacing="1.2">GITHUB.COM/ZECHBIRTH</text>
+</g></svg>
