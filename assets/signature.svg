@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="150" viewBox="0 0 1400 150" role="img" aria-label="Make the complex operable">
+<defs><linearGradient id="back" x1="0" x2="1"><stop stop-color="#111B25"/><stop offset="1" stop-color="#0A101A"/></linearGradient></defs>
+<rect width="1400" height="150" rx="12" fill="url(#back)"/>
+<path d="M29 25 V123 M29 25 H1357 M29 123 H1357" stroke="#27434B" stroke-width="1.5" fill="none"/>
+<path d="M29 123 H820" stroke="#B5FFCF" stroke-width="3"/>
+<text x="61" y="80" fill="#F6F9F7" font-family="Arial,sans-serif" font-weight="bold" font-size="38" letter-spacing="1">MAKE THE COMPLEX OPERABLE.</text>
+<text x="62" y="104" fill="#8C9DA9" font-family="Consolas,monospace" font-size="13" letter-spacing="2">DESIGN  /  TRACE  /  SECURE  /  IMPROVE</text>
+<g fill="none" stroke="#64DCE8" stroke-width="2"><path d="M1000 81 H1084 L1108 51 H1190 L1211 83 H1340"/><path d="M1084 81 L1119 105 H1233" stroke-opacity=".55"/></g>
+<g fill="#B5FFCF"><circle cx="1000" cy="81" r="5"/><circle cx="1108" cy="51" r="5"/><circle cx="1211" cy="83" r="5"/><circle cx="1340" cy="83" r="5"/></g>
+</svg>
