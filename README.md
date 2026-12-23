@@ -79,6 +79,8 @@ My work involves understanding these dependencies, evaluating technical decision
 </tr>
 </table>
 
+**Practical review worksheets:** [API authorization](./docs/api-authorization-review.md) · [Agentic AI security design](./docs/agentic-ai-security-review.md)
+
 ## `04 / CERTIFICATIONS & CREDENTIALS`
 
 | Domain | Credential / Program | Issuing Organization | Verification |
